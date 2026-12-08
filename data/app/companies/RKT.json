@@ -1,0 +1,351 @@
+{
+  "ticker": "RKT",
+  "company_name": "Rocket Companies, Inc.",
+  "sector": "Financials",
+  "currency": "USD",
+  "market": {
+    "available": false,
+    "status": "MISSING"
+  },
+  "financials": {
+    "revenue": {
+      "key": "revenue",
+      "label": "Revenue",
+      "available": false,
+      "value_millions": null,
+      "status": "MISSING",
+      "editable": true
+    },
+    "operating_income": {
+      "key": "operating_income",
+      "label": "Operating income",
+      "available": false,
+      "value_millions": null,
+      "status": "MISSING",
+      "editable": true
+    },
+    "operating_cash_flow": {
+      "key": "operating_cash_flow",
+      "label": "Operating cash flow",
+      "available": true,
+      "value_millions": 1320.0,
+      "original_unit": "USD",
+      "display_unit": "USD millions",
+      "period_start": "2026-01-01",
+      "period_end": "2026-09-30",
+      "filed": "2026-10-30",
+      "method": "TTM",
+      "tag": "NetCashProvidedByUsedInOperatingActivities",
+      "accession": "0001628280-26-068434",
+      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001805284.json",
+      "ttm_sources": {
+        "annual": {
+          "value": -3927000000,
+          "unit": "USD",
+          "period_start": "2025-01-01",
+          "period_end": "2025-12-31",
+          "filed": "2026-03-02",
+          "form": "10-K",
+          "accession": "0001628280-26-013283",
+          "tag": "NetCashProvidedByUsedInOperatingActivities"
+        },
+        "current_ytd": {
+          "value": 2550000000,
+          "unit": "USD",
+          "period_start": "2026-01-01",
+          "period_end": "2026-09-30",
+          "filed": "2026-10-30",
+          "form": "10-Q",
+          "accession": "0001628280-26-068434",
+          "tag": "NetCashProvidedByUsedInOperatingActivities"
+        },
+        "prior_ytd": {
+          "value": -2697000000,
+          "unit": "USD",
+          "period_start": "2025-01-01",
+          "period_end": "2025-09-30",
+          "filed": "2026-10-30",
+          "form": "10-Q",
+          "accession": "0001628280-26-068434",
+          "tag": "NetCashProvidedByUsedInOperatingActivities"
+        }
+      },
+      "status": "REVIEW_REQUIRED",
+      "warnings": [],
+      "editable": true
+    },
+    "capital_expenditure": {
+      "key": "capital_expenditure",
+      "label": "Capital expenditure",
+      "available": true,
+      "value_millions": 160.0,
+      "original_unit": "USD",
+      "display_unit": "USD millions",
+      "period_start": "2026-01-01",
+      "period_end": "2026-09-30",
+      "filed": "2026-10-30",
+      "method": "TTM",
+      "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+      "accession": "0001628280-26-068434",
+      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001805284.json",
+      "ttm_sources": {
+        "annual": {
+          "value": 91000000,
+          "unit": "USD",
+          "period_start": "2025-01-01",
+          "period_end": "2025-12-31",
+          "filed": "2026-03-02",
+          "form": "10-K",
+          "accession": "0001628280-26-013283",
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment"
+        },
+        "current_ytd": {
+          "value": 120000000,
+          "unit": "USD",
+          "period_start": "2026-01-01",
+          "period_end": "2026-09-30",
+          "filed": "2026-10-30",
+          "form": "10-Q",
+          "accession": "0001628280-26-068434",
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment"
+        },
+        "prior_ytd": {
+          "value": 51000000,
+          "unit": "USD",
+          "period_start": "2025-01-01",
+          "period_end": "2025-09-30",
+          "filed": "2026-10-30",
+          "form": "10-Q",
+          "accession": "0001628280-26-068434",
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment"
+        }
+      },
+      "status": "REVIEW_REQUIRED",
+      "warnings": [],
+      "editable": true
+    },
+    "depreciation_amortization": {
+      "key": "depreciation_amortization",
+      "label": "Depreciation and amortization",
+      "available": true,
+      "value_millions": 104.0,
+      "original_unit": "USD",
+      "display_unit": "USD millions",
+      "period_start": "2025-01-01",
+      "period_end": "2025-12-31",
+      "filed": "2026-03-02",
+      "method": "annual_fallback",
+      "tag": "DepreciationDepletionAndAmortization",
+      "accession": "0001628280-26-013283",
+      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001805284.json",
+      "ttm_sources": null,
+      "status": "REVIEW_REQUIRED",
+      "warnings": [
+        "Annual figure, not verified TTM"
+      ],
+      "editable": true
+    },
+    "income_tax_expense": {
+      "key": "income_tax_expense",
+      "label": "Income tax expense",
+      "available": true,
+      "value_millions": 505.0,
+      "original_unit": "USD",
+      "display_unit": "USD millions",
+      "period_start": "2026-01-01",
+      "period_end": "2026-09-30",
+      "filed": "2026-10-30",
+      "method": "TTM",
+      "tag": "IncomeTaxExpenseBenefit",
+      "accession": "0001628280-26-068434",
+      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001805284.json",
+      "ttm_sources": {
+        "annual": {
+          "value": 20000000,
+          "unit": "USD",
+          "period_start": "2025-01-01",
+          "period_end": "2025-12-31",
+          "filed": "2026-03-02",
+          "form": "10-K",
+          "accession": "0001628280-26-013283",
+          "tag": "IncomeTaxExpenseBenefit"
+        },
+        "current_ytd": {
+          "value": 404000000,
+          "unit": "USD",
+          "period_start": "2026-01-01",
+          "period_end": "2026-09-30",
+          "filed": "2026-10-30",
+          "form": "10-Q",
+          "accession": "0001628280-26-068434",
+          "tag": "IncomeTaxExpenseBenefit"
+        },
+        "prior_ytd": {
+          "value": -81000000,
+          "unit": "USD",
+          "period_start": "2025-01-01",
+          "period_end": "2025-09-30",
+          "filed": "2026-10-30",
+          "form": "10-Q",
+          "accession": "0001628280-26-068434",
+          "tag": "IncomeTaxExpenseBenefit"
+        }
+      },
+      "status": "REVIEW_REQUIRED",
+      "warnings": [],
+      "editable": true
+    },
+    "cash": {
+      "key": "cash",
+      "label": "Cash and cash equivalents",
+      "available": true,
+      "value_millions": 2699.0,
+      "original_unit": "USD",
+      "display_unit": "USD millions",
+      "period_start": null,
+      "period_end": "2026-09-30",
+      "filed": "2026-10-30",
+      "method": "latest_balance",
+      "tag": "CashAndCashEquivalentsAtCarryingValue",
+      "accession": "0001628280-26-068434",
+      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001805284.json",
+      "ttm_sources": null,
+      "status": "REVIEW_REQUIRED",
+      "warnings": [],
+      "editable": true
+    },
+    "debt_current": {
+      "key": "debt_current",
+      "label": "Current debt",
+      "available": false,
+      "value_millions": null,
+      "status": "MISSING",
+      "editable": true
+    },
+    "debt_noncurrent": {
+      "key": "debt_noncurrent",
+      "label": "Noncurrent debt",
+      "available": false,
+      "value_millions": null,
+      "status": "MISSING",
+      "editable": true
+    },
+    "shares_outstanding": {
+      "key": "shares_outstanding",
+      "label": "Shares outstanding",
+      "available": false,
+      "value_millions": null,
+      "status": "MISSING",
+      "editable": true
+    },
+    "diluted_shares": {
+      "key": "diluted_shares",
+      "label": "Diluted weighted-average shares",
+      "available": true,
+      "value_millions": 3351.522716,
+      "original_unit": "shares",
+      "display_unit": "million shares",
+      "period_start": "2026-01-01",
+      "period_end": "2026-09-30",
+      "filed": "2026-10-30",
+      "method": "TTM",
+      "tag": "WeightedAverageNumberOfDilutedSharesOutstanding",
+      "accession": "0001628280-26-068434",
+      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001805284.json",
+      "ttm_sources": {
+        "annual": {
+          "value": 1322362708,
+          "unit": "shares",
+          "period_start": "2025-01-01",
+          "period_end": "2025-12-31",
+          "filed": "2026-03-02",
+          "form": "10-K",
+          "accession": "0001628280-26-013283",
+          "tag": "WeightedAverageNumberOfDilutedSharesOutstanding"
+        },
+        "current_ytd": {
+          "value": 2844794900,
+          "unit": "shares",
+          "period_start": "2026-01-01",
+          "period_end": "2026-09-30",
+          "filed": "2026-10-30",
+          "form": "10-Q",
+          "accession": "0001628280-26-068434",
+          "tag": "WeightedAverageNumberOfDilutedSharesOutstanding"
+        },
+        "prior_ytd": {
+          "value": 815634892,
+          "unit": "shares",
+          "period_start": "2025-01-01",
+          "period_end": "2025-09-30",
+          "filed": "2026-10-30",
+          "form": "10-Q",
+          "accession": "0001628280-26-068434",
+          "tag": "WeightedAverageNumberOfDilutedSharesOutstanding"
+        }
+      },
+      "status": "REVIEW_REQUIRED",
+      "warnings": [
+        "Weighted-average diluted shares need review"
+      ],
+      "editable": true
+    },
+    "accounts_receivable": {
+      "key": "accounts_receivable",
+      "label": "Accounts receivable",
+      "available": false,
+      "value_millions": null,
+      "status": "MISSING",
+      "editable": true
+    },
+    "inventory": {
+      "key": "inventory",
+      "label": "Inventory",
+      "available": false,
+      "value_millions": null,
+      "status": "MISSING",
+      "editable": true
+    },
+    "accounts_payable": {
+      "key": "accounts_payable",
+      "label": "Accounts payable",
+      "available": false,
+      "value_millions": null,
+      "status": "MISSING",
+      "editable": true
+    }
+  },
+  "missing_fields": [
+    "revenue",
+    "operating_income",
+    "debt_current",
+    "debt_noncurrent",
+    "shares_outstanding",
+    "accounts_receivable",
+    "inventory",
+    "accounts_payable"
+  ],
+  "status": "MANUAL_REVIEW_REQUIRED",
+  "automatic_dcf_enabled": false,
+  "manual_mode_enabled": true,
+  "fcff_available": false,
+  "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001805284.json",
+  "fetched_at_utc": "2026-12-08T16:57:17.520347+00:00",
+  "warnings": [
+    "Missing: revenue",
+    "Missing: operating_income",
+    "Annual fallback: depreciation_amortization",
+    "Missing: debt_current",
+    "Missing: debt_noncurrent",
+    "Missing: shares_outstanding",
+    "Missing: accounts_receivable",
+    "Missing: inventory",
+    "Missing: accounts_payable",
+    "Financial sector: standard FCFF DCF unsuitable",
+    "FCFF not calculated or validated",
+    "Debt, leases and diluted shares require review",
+    "Working-capital change requires validation",
+    "Standard enterprise FCFF DCF is not appropriate without a sector-specific methodology",
+    "FCFF is not verified. User must supply and review the DCF cash-flow input."
+  ]
+}
