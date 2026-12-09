@@ -6,24 +6,24 @@
   "review_required": 503,
   "note": "Preliminary data quality checks only. No company is certified DCF-ready until TTM source periods, FCFF and diluted shares are verified.",
   "issue_counts": {
-    "Cash and debt reporting dates differ": 130,
+    "Cash and debt reporting dates differ": 129,
     "Diluted share count not yet verified": 503,
     "Stale data: cash": 59,
-    "TTM source periods require verification": 385,
+    "TTM source periods require verification": 384,
     "Unlevered FCFF not yet calculated or verified": 503,
     "Missing capital_expenditure": 115,
-    "Missing shares_outstanding": 109,
+    "Missing shares_outstanding": 110,
     "Missing debt_current": 127,
     "Not all flow figures use TTM": 60,
     "Stale data: debt_noncurrent": 33,
     "Missing debt_noncurrent": 97,
-    "Standard FCFF DCF unsuitable for financial sector": 76,
+    "Standard FCFF DCF unsuitable for financial sector": 77,
     "Flow reporting periods do not match": 71,
     "Stale data: capital_expenditure": 54,
     "Missing cash": 15,
     "Stale data: shares_outstanding": 49,
-    "Stale data: debt_current": 78,
-    "Missing revenue": 7,
+    "Stale data: debt_current": 77,
+    "Missing revenue": 8,
     "Stale data: operating_cash_flow": 10,
     "Non-positive value: shares_outstanding": 5,
     "Missing operating_cash_flow": 5,
@@ -113,19 +113,6 @@
       "status": "REVIEW_REQUIRED",
       "issues": [
         "Diluted share count not yet verified",
-        "TTM source periods require verification",
-        "Unlevered FCFF not yet calculated or verified"
-      ]
-    },
-    {
-      "ticker": "AES",
-      "company_name": "THE AES CORPORATION",
-      "sector": "Utilities",
-      "status": "REVIEW_REQUIRED",
-      "issues": [
-        "Diluted share count not yet verified",
-        "Missing debt_current",
-        "Missing debt_noncurrent",
         "TTM source periods require verification",
         "Unlevered FCFF not yet calculated or verified"
       ]
@@ -850,19 +837,6 @@
       "status": "REVIEW_REQUIRED",
       "issues": [
         "Diluted share count not yet verified",
-        "TTM source periods require verification",
-        "Unlevered FCFF not yet calculated or verified"
-      ]
-    },
-    {
-      "ticker": "TECH",
-      "company_name": "BIO-TECHNE Corp",
-      "sector": "Health Care",
-      "status": "REVIEW_REQUIRED",
-      "issues": [
-        "Cash and debt reporting dates differ",
-        "Diluted share count not yet verified",
-        "Stale data: debt_current",
         "TTM source periods require verification",
         "Unlevered FCFF not yet calculated or verified"
       ]
@@ -5133,6 +5107,21 @@
       ]
     },
     {
+      "ticker": "RKT",
+      "company_name": "Rocket Companies, Inc.",
+      "sector": "Financials",
+      "status": "REVIEW_REQUIRED",
+      "issues": [
+        "Diluted share count not yet verified",
+        "Missing debt_current",
+        "Missing debt_noncurrent",
+        "Missing revenue",
+        "Missing shares_outstanding",
+        "Standard FCFF DCF unsuitable for financial sector",
+        "Unlevered FCFF not yet calculated or verified"
+      ]
+    },
+    {
       "ticker": "ROK",
       "company_name": "ROCKWELL AUTOMATION, INC",
       "sector": "Industrials",
@@ -5298,6 +5287,17 @@
         "Diluted share count not yet verified",
         "Stale data: debt_current",
         "Stale data: debt_noncurrent",
+        "TTM source periods require verification",
+        "Unlevered FCFF not yet calculated or verified"
+      ]
+    },
+    {
+      "ticker": "SN",
+      "company_name": "SHARKNINJA, INC.",
+      "sector": "Consumer Discretionary",
+      "status": "REVIEW_REQUIRED",
+      "issues": [
+        "Diluted share count not yet verified",
         "TTM source periods require verification",
         "Unlevered FCFF not yet calculated or verified"
       ]
