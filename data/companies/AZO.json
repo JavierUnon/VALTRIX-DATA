@@ -1,91 +1,283 @@
 {
   "ticker": "AZO",
   "cik": "0000866787",
-  "company_name": "AutoZone,\u00a0Inc.",
+  "company_name": "AUTOZONE INC",
   "sector": "Consumer Discretionary",
   "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000866787.json",
-  "fetched_at_utc": "2026-12-18T11:27:27.606695+00:00",
+  "fetched_at_utc": "2026-12-19T10:52:11.464511+00:00",
   "financials": {
     "revenue": {
-      "value": 20338555000,
+      "value": 20671460000,
       "unit": "USD",
-      "period_start": "2025-08-31",
-      "period_end": "2026-08-29",
-      "filed": "2026-10-26",
-      "form": "10-K",
-      "accession": "0001104659-26-118791",
+      "period_start": "2026-08-30",
+      "period_end": "2026-11-21",
+      "filed": "2026-12-18",
+      "form": "10-Q",
+      "accession": "0001104659-26-139127",
       "tag": "Revenues",
-      "method": "annual_fallback",
-      "warning": "TTM not verifiable from comparable periods"
+      "method": "TTM",
+      "formula": "annual + current_ytd - prior_ytd",
+      "sources": {
+        "annual": {
+          "value": 20338555000,
+          "unit": "USD",
+          "period_start": "2025-08-31",
+          "period_end": "2026-08-29",
+          "filed": "2026-10-26",
+          "form": "10-K",
+          "accession": "0001104659-26-118791",
+          "tag": "Revenues"
+        },
+        "current_ytd": {
+          "value": 4961535000,
+          "unit": "USD",
+          "period_start": "2026-08-30",
+          "period_end": "2026-11-21",
+          "filed": "2026-12-18",
+          "form": "10-Q",
+          "accession": "0001104659-26-139127",
+          "tag": "Revenues"
+        },
+        "prior_ytd": {
+          "value": 4628630000,
+          "unit": "USD",
+          "period_start": "2025-08-31",
+          "period_end": "2025-11-22",
+          "filed": "2026-12-18",
+          "form": "10-Q",
+          "accession": "0001104659-26-139127",
+          "tag": "Revenues"
+        }
+      }
     },
     "operating_cash_flow": {
-      "value": 3249117000,
+      "value": 3276300000,
       "unit": "USD",
-      "period_start": "2025-08-31",
-      "period_end": "2026-08-29",
-      "filed": "2026-10-26",
-      "form": "10-K",
-      "accession": "0001104659-26-118791",
+      "period_start": "2026-08-30",
+      "period_end": "2026-11-21",
+      "filed": "2026-12-18",
+      "form": "10-Q",
+      "accession": "0001104659-26-139127",
       "tag": "NetCashProvidedByUsedInOperatingActivities",
-      "method": "annual_fallback",
-      "warning": "TTM not verifiable from comparable periods"
+      "method": "TTM",
+      "formula": "annual + current_ytd - prior_ytd",
+      "sources": {
+        "annual": {
+          "value": 3249117000,
+          "unit": "USD",
+          "period_start": "2025-08-31",
+          "period_end": "2026-08-29",
+          "filed": "2026-10-26",
+          "form": "10-K",
+          "accession": "0001104659-26-118791",
+          "tag": "NetCashProvidedByUsedInOperatingActivities"
+        },
+        "current_ytd": {
+          "value": 971354000,
+          "unit": "USD",
+          "period_start": "2026-08-30",
+          "period_end": "2026-11-21",
+          "filed": "2026-12-18",
+          "form": "10-Q",
+          "accession": "0001104659-26-139127",
+          "tag": "NetCashProvidedByUsedInOperatingActivities"
+        },
+        "prior_ytd": {
+          "value": 944171000,
+          "unit": "USD",
+          "period_start": "2025-08-31",
+          "period_end": "2025-11-22",
+          "filed": "2026-12-18",
+          "form": "10-Q",
+          "accession": "0001104659-26-139127",
+          "tag": "NetCashProvidedByUsedInOperatingActivities"
+        }
+      }
     },
     "capital_expenditure": {
-      "value": 1433587000,
+      "value": 1445711000,
       "unit": "USD",
-      "period_start": "2025-08-31",
-      "period_end": "2026-08-29",
-      "filed": "2026-10-26",
-      "form": "10-K",
-      "accession": "0001104659-26-118791",
+      "period_start": "2026-08-30",
+      "period_end": "2026-11-21",
+      "filed": "2026-12-18",
+      "form": "10-Q",
+      "accession": "0001104659-26-139127",
       "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
-      "method": "annual_fallback",
-      "warning": "TTM not verifiable from comparable periods"
+      "method": "TTM",
+      "formula": "annual + current_ytd - prior_ytd",
+      "sources": {
+        "annual": {
+          "value": 1433587000,
+          "unit": "USD",
+          "period_start": "2025-08-31",
+          "period_end": "2026-08-29",
+          "filed": "2026-10-26",
+          "form": "10-K",
+          "accession": "0001104659-26-118791",
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment"
+        },
+        "current_ytd": {
+          "value": 326297000,
+          "unit": "USD",
+          "period_start": "2026-08-30",
+          "period_end": "2026-11-21",
+          "filed": "2026-12-18",
+          "form": "10-Q",
+          "accession": "0001104659-26-139127",
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment"
+        },
+        "prior_ytd": {
+          "value": 314173000,
+          "unit": "USD",
+          "period_start": "2025-08-31",
+          "period_end": "2025-11-22",
+          "filed": "2026-12-18",
+          "form": "10-Q",
+          "accession": "0001104659-26-139127",
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment"
+        }
+      }
     },
     "operating_income": {
-      "value": 3723314000,
+      "value": 3838500000,
       "unit": "USD",
-      "period_start": "2025-08-31",
-      "period_end": "2026-08-29",
-      "filed": "2026-10-26",
-      "form": "10-K",
-      "accession": "0001104659-26-118791",
+      "period_start": "2026-08-30",
+      "period_end": "2026-11-21",
+      "filed": "2026-12-18",
+      "form": "10-Q",
+      "accession": "0001104659-26-139127",
       "tag": "OperatingIncomeLoss",
-      "method": "annual_fallback",
-      "warning": "TTM not verifiable from comparable periods"
+      "method": "TTM",
+      "formula": "annual + current_ytd - prior_ytd",
+      "sources": {
+        "annual": {
+          "value": 3723314000,
+          "unit": "USD",
+          "period_start": "2025-08-31",
+          "period_end": "2026-08-29",
+          "filed": "2026-10-26",
+          "form": "10-K",
+          "accession": "0001104659-26-118791",
+          "tag": "OperatingIncomeLoss"
+        },
+        "current_ytd": {
+          "value": 899391000,
+          "unit": "USD",
+          "period_start": "2026-08-30",
+          "period_end": "2026-11-21",
+          "filed": "2026-12-18",
+          "form": "10-Q",
+          "accession": "0001104659-26-139127",
+          "tag": "OperatingIncomeLoss"
+        },
+        "prior_ytd": {
+          "value": 784205000,
+          "unit": "USD",
+          "period_start": "2025-08-31",
+          "period_end": "2025-11-22",
+          "filed": "2026-12-18",
+          "form": "10-Q",
+          "accession": "0001104659-26-139127",
+          "tag": "OperatingIncomeLoss"
+        }
+      }
     },
     "depreciation_amortization": {
-      "value": 684265000,
+      "value": 702466000,
       "unit": "USD",
-      "period_start": "2025-08-31",
-      "period_end": "2026-08-29",
-      "filed": "2026-10-26",
-      "form": "10-K",
-      "accession": "0001104659-26-118791",
+      "period_start": "2026-08-30",
+      "period_end": "2026-11-21",
+      "filed": "2026-12-18",
+      "form": "10-Q",
+      "accession": "0001104659-26-139127",
       "tag": "DepreciationDepletionAndAmortization",
-      "method": "annual_fallback",
-      "warning": "TTM not verifiable from comparable periods"
+      "method": "TTM",
+      "formula": "annual + current_ytd - prior_ytd",
+      "sources": {
+        "annual": {
+          "value": 684265000,
+          "unit": "USD",
+          "period_start": "2025-08-31",
+          "period_end": "2026-08-29",
+          "filed": "2026-10-26",
+          "form": "10-K",
+          "accession": "0001104659-26-118791",
+          "tag": "DepreciationDepletionAndAmortization"
+        },
+        "current_ytd": {
+          "value": 166395000,
+          "unit": "USD",
+          "period_start": "2026-08-30",
+          "period_end": "2026-11-21",
+          "filed": "2026-12-18",
+          "form": "10-Q",
+          "accession": "0001104659-26-139127",
+          "tag": "DepreciationDepletionAndAmortization"
+        },
+        "prior_ytd": {
+          "value": 148194000,
+          "unit": "USD",
+          "period_start": "2025-08-31",
+          "period_end": "2025-11-22",
+          "filed": "2026-12-18",
+          "form": "10-Q",
+          "accession": "0001104659-26-139127",
+          "tag": "DepreciationDepletionAndAmortization"
+        }
+      }
     },
     "income_tax_expense": {
-      "value": 677923000,
+      "value": 700961000,
       "unit": "USD",
-      "period_start": "2025-08-31",
-      "period_end": "2026-08-29",
-      "filed": "2026-10-26",
-      "form": "10-K",
-      "accession": "0001104659-26-118791",
+      "period_start": "2026-08-30",
+      "period_end": "2026-11-21",
+      "filed": "2026-12-18",
+      "form": "10-Q",
+      "accession": "0001104659-26-139127",
       "tag": "IncomeTaxExpenseBenefit",
-      "method": "annual_fallback",
-      "warning": "TTM not verifiable from comparable periods"
+      "method": "TTM",
+      "formula": "annual + current_ytd - prior_ytd",
+      "sources": {
+        "annual": {
+          "value": 677923000,
+          "unit": "USD",
+          "period_start": "2025-08-31",
+          "period_end": "2026-08-29",
+          "filed": "2026-10-26",
+          "form": "10-K",
+          "accession": "0001104659-26-118791",
+          "tag": "IncomeTaxExpenseBenefit"
+        },
+        "current_ytd": {
+          "value": 170150000,
+          "unit": "USD",
+          "period_start": "2026-08-30",
+          "period_end": "2026-11-21",
+          "filed": "2026-12-18",
+          "form": "10-Q",
+          "accession": "0001104659-26-139127",
+          "tag": "IncomeTaxExpenseBenefit"
+        },
+        "prior_ytd": {
+          "value": 147112000,
+          "unit": "USD",
+          "period_start": "2025-08-31",
+          "period_end": "2025-11-22",
+          "filed": "2026-12-18",
+          "form": "10-Q",
+          "accession": "0001104659-26-139127",
+          "tag": "IncomeTaxExpenseBenefit"
+        }
+      }
     },
     "cash": {
-      "value": 326115000,
+      "value": 293050000,
       "unit": "USD",
       "period_start": null,
-      "period_end": "2026-08-29",
-      "filed": "2026-10-26",
-      "form": "10-K",
-      "accession": "0001104659-26-118791",
+      "period_end": "2026-11-21",
+      "filed": "2026-12-18",
+      "form": "10-Q",
+      "accession": "0001104659-26-139127",
       "tag": "CashAndCashEquivalentsAtCarryingValue",
       "method": "latest_balance"
     },
@@ -101,59 +293,91 @@
       "method": "latest_balance"
     },
     "debt_noncurrent": {
-      "value": 9078320000,
+      "value": 9282637000,
       "unit": "USD",
       "period_start": null,
-      "period_end": "2026-08-29",
-      "filed": "2026-10-26",
-      "form": "10-K",
-      "accession": "0001104659-26-118791",
+      "period_end": "2026-11-21",
+      "filed": "2026-12-18",
+      "form": "10-Q",
+      "accession": "0001104659-26-139127",
       "tag": "LongTermDebtNoncurrent",
       "method": "latest_balance"
     },
     "shares_outstanding": {
-      "value": 16173000,
+      "value": 15934000,
       "unit": "shares",
       "period_start": null,
-      "period_end": "2026-08-29",
-      "filed": "2026-10-26",
-      "form": "10-K",
-      "accession": "0001104659-26-118791",
+      "period_end": "2026-11-21",
+      "filed": "2026-12-18",
+      "form": "10-Q",
+      "accession": "0001104659-26-139127",
       "tag": "CommonStockSharesOutstanding",
       "method": "latest_balance"
     },
     "diluted_shares": {
-      "value": 16865000,
+      "value": 16179000,
       "unit": "shares",
-      "period_start": "2025-08-31",
-      "period_end": "2026-08-29",
-      "filed": "2026-10-26",
-      "form": "10-K",
-      "accession": "0001104659-26-118791",
+      "period_start": "2026-08-30",
+      "period_end": "2026-11-21",
+      "filed": "2026-12-18",
+      "form": "10-Q",
+      "accession": "0001104659-26-139127",
       "tag": "WeightedAverageNumberOfDilutedSharesOutstanding",
-      "method": "annual_fallback",
-      "warning": "TTM not verifiable from comparable periods"
+      "method": "TTM",
+      "formula": "annual + current_ytd - prior_ytd",
+      "sources": {
+        "annual": {
+          "value": 16865000,
+          "unit": "shares",
+          "period_start": "2025-08-31",
+          "period_end": "2026-08-29",
+          "filed": "2026-10-26",
+          "form": "10-K",
+          "accession": "0001104659-26-118791",
+          "tag": "WeightedAverageNumberOfDilutedSharesOutstanding"
+        },
+        "current_ytd": {
+          "value": 16416000,
+          "unit": "shares",
+          "period_start": "2026-08-30",
+          "period_end": "2026-11-21",
+          "filed": "2026-12-18",
+          "form": "10-Q",
+          "accession": "0001104659-26-139127",
+          "tag": "WeightedAverageNumberOfDilutedSharesOutstanding"
+        },
+        "prior_ytd": {
+          "value": 17102000,
+          "unit": "shares",
+          "period_start": "2025-08-31",
+          "period_end": "2025-11-22",
+          "filed": "2026-12-18",
+          "form": "10-Q",
+          "accession": "0001104659-26-139127",
+          "tag": "WeightedAverageNumberOfDilutedSharesOutstanding"
+        }
+      }
     },
     "accounts_receivable": {
-      "value": 755026000,
+      "value": 774265000,
       "unit": "USD",
       "period_start": null,
-      "period_end": "2026-08-29",
-      "filed": "2026-10-26",
-      "form": "10-K",
-      "accession": "0001104659-26-118791",
+      "period_end": "2026-11-21",
+      "filed": "2026-12-18",
+      "form": "10-Q",
+      "accession": "0001104659-26-139127",
       "tag": "AccountsReceivableNetCurrent",
       "method": "latest_balance"
     },
     "inventory": null,
     "accounts_payable": {
-      "value": 8596585000,
+      "value": 8662276000,
       "unit": "USD",
       "period_start": null,
-      "period_end": "2026-08-29",
-      "filed": "2026-10-26",
-      "form": "10-K",
-      "accession": "0001104659-26-118791",
+      "period_end": "2026-11-21",
+      "filed": "2026-12-18",
+      "form": "10-Q",
+      "accession": "0001104659-26-139127",
       "tag": "AccountsPayableCurrent",
       "method": "latest_balance"
     }
@@ -162,14 +386,7 @@
   "import_status": "REVIEW_REQUIRED",
   "auto_dcf_ready": false,
   "warnings": [
-    "Annual fallback: revenue",
-    "Annual fallback: operating_cash_flow",
-    "Annual fallback: capital_expenditure",
-    "Annual fallback: operating_income",
-    "Annual fallback: depreciation_amortization",
-    "Annual fallback: income_tax_expense",
     "Out-of-range or stale period: debt_current",
-    "Annual fallback: diluted_shares",
     "Missing: inventory",
     "FCFF not calculated or validated",
     "Debt, leases and diluted shares require review",
